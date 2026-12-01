@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spiritual Collection | MGM PRODUCTS</title>
+
+<style>
+:root {
+  --maroon:#500605;
+  --dark:#12090b;
+  --gold:#d8b56d;
+  --lightgold:#f1d99d;
+  --cream:#fffaf1;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  margin:0;
+  padding:0;
+  background:var(--dark);
+  color:var(--cream);
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+}
+
+.header {
+  text-align:center;
+  padding:35px 15px 20px;
+}
+
+.brand {
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:4px;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+
+.header h1 {
+  color:var(--lightgold);
+  font-family:Georgia,serif;
+  font-size:36px;
+  margin:0 0 10px;
+}
+
+.header p {
+  color:#e8d8bd;
+  font-size:14px;
+  line-height:1.7;
+  margin:0;
+}
+
+.gold-line {
+  width:75px;
+  height:2px;
+  background:var(--gold);
+  margin:18px auto;
+}
+
+.search-wrap {
+  width:100%;
+  padding:10px 15px 25px;
+}
+
+.search {
+  display:block;
+  width:100%;
+  max-width:520px;
+  margin:auto;
+  padding:14px 18px;
+  border:1px solid var(--gold);
+  border-radius:7px;
+  outline:none;
+  background:var(--cream);
+  color:#211;
+  font-size:15px;
+}
+
+.grid {
+  width:100%;
+  max-width:1250px;
+  margin:auto;
+  padding:5px 18px 35px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+}
+
+.card {
+  min-width:0;
+  background:#1d090d;
+  border:1px solid rgba(216,181,109,.65);
+  border-radius:10px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:transform .2s ease,border-color .2s ease;
+}
+
+.card:hover {
+  transform:translateY(-4px);
+  border-color:var(--lightgold);
+}
+
+.image-box {
+  width:100%;
+  aspect-ratio:1/1;
+  background:var(--maroon);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:9px;
+}
+
+.card img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+
+.card h2 {
+  color:var(--lightgold);
+  font-size:15px;
+  line-height:1.4;
+  font-weight:600;
+  text-align:center;
+  margin:0;
+  padding:13px 8px;
+  min-height:53px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.empty {
+  display:none;
+  text-align:center;
+  padding:35px 10px;
+  color:var(--lightgold);
+}
+
+.detail {
+  display:none;
+  max-width:850px;
+  margin:auto;
+  padding:15px 18px 35px;
+  text-align:center;
+}
+
+.detail h2 {
+  color:var(--lightgold);
+  font-family:Georgia,serif;
+  font-size:28px;
+  margin:20px 0;
+}
+
+.detail img {
+  display:block;
+  width:100%;
+  max-width:550px;
+  max-height:650px;
+  height:auto;
+  object-fit:contain;
+  margin:0 auto 20px;
+  padding:10px;
+  background:var(--maroon);
+  border:1px solid var(--gold);
+  border-radius:10px;
+}
+
+.detail p {
+  color:#e8d8bd;
+  line-height:1.7;
+}
+
+.btn {
+  display:inline-block;
+  padding:13px 23px;
+  margin:9px 5px;
+  border-radius:6px;
+  border:1px solid var(--gold);
+  font-size:14px;
+  font-weight:bold;
+  text-decoration:none;
+  cursor:pointer;
+}
+
+.back {
+  background:transparent;
+  color:var(--lightgold);
+}
+
+.order {
+  background:var(--gold);
+  color:#210b0b;
+}
+
+.footer {
+  border-top:1px solid rgba(216,181,109,.5);
+  text-align:center;
+  padding:30px 15px;
+  color:#e8d8bd;
+  font-size:14px;
+  line-height:1.9;
+}
+
+.footer strong {
+  color:var(--lightgold);
+}
+
+.footer .tagline {
+  color:var(--gold);
+  letter-spacing:1px;
+}
+
+@media(max-width:650px) {
+  .header {
+    padding-top:28px;
+  }
+
+  .header h1 {
+    font-size:28px;
+  }
+
+  .grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
+    padding:5px 10px 25px;
+  }
+
+  .card h2 {
+    font-size:13px;
+    padding:10px 5px;
+    min-height:48px;
+  }
+
+  .image-box {
+    padding:6px;
+  }
+}
+
+@media(max-width:340px) {
+  .grid {
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="brand">MGM PRODUCTS</div>
+  <h1>Spiritual Collection</h1>
+  <div class="gold-line"></div>
+  <p>Divine Designs • Traditional Art • Creative MDF Products</p>
+</header>
+
+<div class="search-wrap">
+  <input
+    class="search"
+    id="search"
+    type="search"
+    placeholder="Search spiritual products..."
+    aria-label="Search products"
+  >
+</div>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">No products found.</div>
+
+  <section class="detail" id="detail">
+    <button class="btn back" id="back">← Back to Collection</button>
+    <h2 id="productName"></h2>
+    <img id="productImage" src="" alt="">
+    <p>Beautiful MDF designs by MGM PRODUCTS.</p>
+    <a class="btn order" id="order" href="#" target="_blank" rel="noopener">
+      Order on WhatsApp
+    </a>
+    <br>
+    <button class="btn back" id="backBottom">← Back to Collection</button>
+  </section>
+</main>
+
+<footer class="footer">
+  <strong>Have a design of your own?</strong><br>
+  We can customize any design according to your requirements.<br>
+  Share your reference image with us on WhatsApp and let us create it for you.
+  <br><br>
+  <strong>MGM PRODUCTS</strong><br>
+  <span class="tagline">YOUR CREATIVE PARTNER</span>
+</footer>
+
+<script>
+const products = [
+  {name:"Ganesha",file:"Ganesh.png"},
+  {name:"Maa Laxmi",file:"Laxmi.png"},
+  {name:"Kathakali",file:"Kathakali.png"},
+  {name:"Lord Shiva",file:"Shiva.jpg"},
+  {name:"Shiv",file:"Shiv.jpg"},
+  {name:"Adiyogi",file:"Adiyogi.jpg"},
+  {name:"Seven Chakras",file:"SevenChakras.jpg"},
+  {name:"Shri Yantra",file:"ShriYantra.jpg"},
+  {name:"Maa Durga",file:"Durga.png"},
+  {name:"Buddha",file:"Buddha.jpg"},
+  {name:"Maa Durga Design",file:"MaaDurga.png"},
+  {name:"Lord Jagannath",file:"Jagannath.png"},
+  {name:"Shrinathji",file:"Shrinathji.png"},
+  {name:"Radha Krishna",file:"RadhaKrishna.png"},
+  {name:"Lord Krishna",file:"Krishna.png"},
+  {name:"Bal Krishna",file:"BalKrishna.png"},
+  {name:"Bal Hanuman",file:"BalHanuman.png"},
+  {name:"Lord Jagannath Design",file:"LordJagannath.png"},
+  {name:"Maa Saraswati",file:"Saraswati.png"},
+  {name:"Buddha Under Bodhi Tree",file:"Buddhaunderbodhitree.jpg"}
+];
+
+const grid = document.getElementById("grid");
+const search = document.getElementById("search");
+const empty = document.getElementById("empty");
+const detail = document.getElementById("detail");
+const whatsappNumber = "918393900333";
+
+function render(list) {
+  grid.innerHTML = "";
+  empty.style.display = list.length ? "none" : "block";
+
+  list.forEach(product => {
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const imageBox = document.createElement("div");
+    imageBox.className = "image-box";
+
+    const img = document.createElement("img");
+    img.src = "./" + encodeURIComponent(product.file);
+    img.alt = product.name;
+    img.loading = "lazy";
+
+    img.onerror = function() {
+      this.style.display = "none";
+      imageBox.textContent = "Image unavailable";
+      imageBox.style.color = "#f1d99d";
+      imageBox.style.fontSize = "13px";
+    };
+
+    const title = document.createElement("h2");
+    title.textContent = product.name;
+
+    imageBox.appendChild(img);
+    card.appendChild(imageBox);
+    card.appendChild(title);
+
+    card.addEventListener("click", () => openProduct(product));
+    grid.appendChild(card);
+  });
+}
+
+function openProduct(product) {
+  grid.style.display = "none";
+  search.parentElement.style.display = "none";
+  empty.style.display = "none";
+  detail.style.display = "block";
+
+  document.getElementById("productName").textContent = product.name;
+
+  const image = document.getElementById("productImage");
+  image.src = "./" + encodeURIComponent(product.file);
+  image.alt = product.name;
+  image.style.display = "block";
+
+  const message =
+    "Hello MGM PRODUCTS, I am interested in " +
+    product.name + ". Please share the details.";
+
+  document.getElementById("order").href =
+    "https://wa.me/" + whatsappNumber +
+    "?text=" + encodeURIComponent(message);
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function backToProducts() {
+  detail.style.display = "none";
+  grid.style.display = "grid";
+  search.parentElement.style.display = "block";
+
+  render(products.filter(product =>
+    product.name.toLowerCase().includes(search.value.toLowerCase())
+  ));
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+document.getElementById("back").addEventListener("click",backToProducts);
+document.getElementById("backBottom").addEventListener("click",backToProducts);
+
+search.addEventListener("input",function() {
+  render(products.filter(product =>
+    product.name.toLowerCase().includes(this.value.toLowerCase())
+  ));
+});
+
+render(products);
+</script>
+
+</body>
+</html>
